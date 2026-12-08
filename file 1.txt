@@ -1,7 +1,4 @@
 hiiii
 
-<<<<<<< HEAD
-heloooo
-=======
 byeee2
->>>>>>> c
+byeeee3
